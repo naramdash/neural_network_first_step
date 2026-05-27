@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.python-version
+
+# MNIST 전체 데이터(대용량). 작은 샘플만 커밋합니다.
+mnist_dataset/mnist_train.csv
+mnist_dataset/mnist_test.csv
